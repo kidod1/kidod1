@@ -1,5 +1,24 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "candle_time": "2026-12-02 08:00:00+00:00",
+   "close": 72.94,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.4489,
+   "symbol": "SOLUSDT",
+   "with_trend": null
+  },
+  {
+   "candle_time": "2026-12-02 08:00:00+00:00",
+   "close": 0.9476,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.4486,
+   "symbol": "XRPUSDT",
+   "with_trend": null
+  }
+ ],
  "resolved": [
   {
    "actual_close": 94.22,
