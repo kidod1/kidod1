@@ -1,5 +1,15 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "candle_time": "2026-12-19 00:00:00+00:00",
+   "close": 1543.1,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5505,
+   "symbol": "ETHUSDT",
+   "with_trend": null
+  }
+ ],
  "resolved": [
   {
    "actual_close": 693.6,
