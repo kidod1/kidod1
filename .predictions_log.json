@@ -1,27 +1,6 @@
 {
- "pending": [
-  {
-   "candle_time": "2026-12-24 01:00:00+00:00",
-   "close": 1531.26,
-   "horizon": 4,
-   "interval": "1h",
-   "prob_up": 0.5902,
-   "symbol": "ETHUSDT",
-   "with_trend": null
-  }
- ],
+ "pending": [],
  "resolved": [
-  {
-   "actual_close": 2449.85,
-   "candle_time": "2026-08-26 11:00:00+00:00",
-   "close": 2463.09,
-   "correct": false,
-   "horizon": 4,
-   "interval": "1h",
-   "prob_up": 0.6048,
-   "symbol": "ETHUSDT",
-   "with_trend": true
-  },
   {
    "actual_close": 78472.41,
    "candle_time": "2026-08-26 14:00:00+00:00",
@@ -5509,6 +5488,17 @@
    "interval": "1h",
    "prob_up": 0.4252,
    "symbol": "BTCUSDT",
+   "with_trend": null
+  },
+  {
+   "actual_close": 1544.66,
+   "candle_time": "2026-12-24 01:00:00+00:00",
+   "close": 1531.26,
+   "correct": true,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5902,
+   "symbol": "ETHUSDT",
    "with_trend": null
   }
  ]
