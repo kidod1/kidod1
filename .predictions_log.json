@@ -1,5 +1,33 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "candle_time": "2026-12-26 00:00:00+00:00",
+   "close": 61.23,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5677,
+   "symbol": "SOLUSDT",
+   "with_trend": true
+  },
+  {
+   "candle_time": "2026-12-26 00:00:00+00:00",
+   "close": 0.8173,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.6044,
+   "symbol": "XRPUSDT",
+   "with_trend": true
+  },
+  {
+   "candle_time": "2026-12-26 00:00:00+00:00",
+   "close": 467.6,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5531,
+   "symbol": "BNBUSDT",
+   "with_trend": null
+  }
+ ],
  "resolved": [
   {
    "actual_close": 78472.41,
