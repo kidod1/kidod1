@@ -1,27 +1,25 @@
 {
  "pending": [
   {
-   "candle_time": "2026-12-31 02:00:00+00:00",
-   "close": 61.45,
+   "candle_time": "2026-12-31 10:00:00+00:00",
+   "close": 60.78,
    "horizon": 4,
    "interval": "1h",
-   "prob_up": 0.5721,
+   "prob_up": 0.5568,
    "symbol": "SOLUSDT",
+   "with_trend": true
+  },
+  {
+   "candle_time": "2026-12-31 10:00:00+00:00",
+   "close": 474.0,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5587,
+   "symbol": "BNBUSDT",
    "with_trend": true
   }
  ],
  "resolved": [
-  {
-   "actual_close": 2438.62,
-   "candle_time": "2026-08-29 01:00:00+00:00",
-   "close": 2443.78,
-   "correct": false,
-   "horizon": 4,
-   "interval": "1h",
-   "prob_up": 0.5814,
-   "symbol": "ETHUSDT",
-   "with_trend": true
-  },
   {
    "actual_close": 78144.68,
    "candle_time": "2026-08-29 23:00:00+00:00",
@@ -5508,6 +5506,17 @@
    "horizon": 4,
    "interval": "1h",
    "prob_up": 0.5533,
+   "symbol": "SOLUSDT",
+   "with_trend": true
+  },
+  {
+   "actual_close": 61.06,
+   "candle_time": "2026-12-31 02:00:00+00:00",
+   "close": 61.45,
+   "correct": false,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5721,
    "symbol": "SOLUSDT",
    "with_trend": true
   }
