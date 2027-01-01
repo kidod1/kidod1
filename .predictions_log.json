@@ -1,47 +1,25 @@
 {
  "pending": [
   {
-   "candle_time": "2026-12-31 23:00:00+00:00",
-   "close": 49382.95,
+   "candle_time": "2027-01-01 07:00:00+00:00",
+   "close": 49422.96,
    "horizon": 4,
    "interval": "1h",
-   "prob_up": 0.6815,
+   "prob_up": 0.6453,
    "symbol": "BTCUSDT",
    "with_trend": true
   },
   {
-   "candle_time": "2026-12-31 23:00:00+00:00",
-   "close": 59.81,
+   "candle_time": "2027-01-01 07:00:00+00:00",
+   "close": 60.18,
    "horizon": 4,
    "interval": "1h",
-   "prob_up": 0.5671,
+   "prob_up": 0.5744,
    "symbol": "SOLUSDT",
    "with_trend": true
   }
  ],
  "resolved": [
-  {
-   "actual_close": 2477.12,
-   "candle_time": "2026-08-30 10:00:00+00:00",
-   "close": 2459.68,
-   "correct": true,
-   "horizon": 4,
-   "interval": "1h",
-   "prob_up": 0.6238,
-   "symbol": "ETHUSDT",
-   "with_trend": null
-  },
-  {
-   "actual_close": 2510.64,
-   "candle_time": "2026-08-30 14:00:00+00:00",
-   "close": 2477.12,
-   "correct": true,
-   "horizon": 4,
-   "interval": "1h",
-   "prob_up": 0.5796,
-   "symbol": "ETHUSDT",
-   "with_trend": null
-  },
   {
    "actual_close": 77937.04,
    "candle_time": "2026-08-30 20:00:00+00:00",
@@ -5518,6 +5496,28 @@
    "interval": "1h",
    "prob_up": 0.5587,
    "symbol": "BNBUSDT",
+   "with_trend": true
+  },
+  {
+   "actual_close": 49224.57,
+   "candle_time": "2026-12-31 23:00:00+00:00",
+   "close": 49382.95,
+   "correct": false,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.6815,
+   "symbol": "BTCUSDT",
+   "with_trend": true
+  },
+  {
+   "actual_close": 60.02,
+   "candle_time": "2026-12-31 23:00:00+00:00",
+   "close": 59.81,
+   "correct": true,
+   "horizon": 4,
+   "interval": "1h",
+   "prob_up": 0.5671,
+   "symbol": "SOLUSDT",
    "with_trend": true
   }
  ]
